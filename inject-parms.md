@@ -7,15 +7,15 @@ SYNOPSIS
         inject-parms -h|--help
 
 DESCRIPTION
-        Given one or more input files containing parameter reference strings of
-        the form "" or "", and/or command interpolation
-        strings of the form "`command\'", use "parmdb" parameters to
-        replace the strings with parameter values or command output,
-        respectively and write an output file for each input file.
-
-        Substitutions are processed exactly as if the input file contents
+        This script is meant to inject parameter values into configuration files
+        at runtime. Specifically, given one or more input files containing
+        parameter reference strings (e.g. "$parmname" or "${parmname}"),
+        and/or command interpolation strings of the form "`command\'",
+        inject-parms will replace the reference strings with parameter values or
+        command output, respectively, and write an output file for each input
+        file.  Substitutions are processed exactly as if the input file contents
         were in a shell here-document and all parmdb parameters were
-        environment variables.
+        shell variables.
 
         By default, inject-parms will not overwrite an existing file; if the --force
         option is given, it will.
@@ -31,6 +31,11 @@ DESCRIPTION
         that directory is used as an input file and the input directory is
         structure is copied to the output directory tree.
 
+        Note that *any* strings within an input file that look like parameter
+        references or command interpolations will be treated as such, so you
+        need to use shell backslash escapes on "$" or "`" characters if
+        you need to preserve them.
+
 PORTABILITY
         This script uses the "here-document" internally to handle parameter
         and command substitution. In at least some versions of the ash shell
@@ -42,5 +47,8 @@ ENVIRONMENT
         PARM_DB
             The path of the directory to use as the object store. Each
             parameter is a file in the directory.
+
+SEE ALSO
+        parmdb
 
 ```
