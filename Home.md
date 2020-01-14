@@ -4,10 +4,10 @@ Many documents in the wiki are generated automatically when a change is
 committed. These documents are simply snapshots of each script's 
 documentation.
 
-- [check-mysql](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/check-mysql) - Script to check if mysql server is running
-- [echo-n](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/echo-n) - A portable "echo" command that suppresses the final newline
-- [getTZ](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/getTZ) - Convert $TIMEZONE into a format suitable for the TZ variable
-- [inject-parms](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/inject-parms) - Inject parameter values into template files
-- [mysql](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/mysql) - Wrapper script for mysql client
-- [parmdb](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/parmdb) - A simple secret/parameter database
-- [random](https://github.com/gwilliam-ucar-edu/swes-container-tools/wiki/random) - Generate random string of characters in base64 alphabet
+- [check-mysql](https://github.com/NCAR/swes-container-tools/wiki/check-mysql) - Script to check if mysql server is running
+- [echo-n](https://github.com/NCAR/swes-container-tools/wiki/echo-n) - A portable "echo" command that suppresses the final newline
+- [getTZ](https://github.com/NCAR/swes-container-tools/wiki/getTZ) - Convert $TIMEZONE into a format suitable for the TZ variable
+- [inject-parms](https://github.com/NCAR/swes-container-tools/wiki/inject-parms) - Inject parameter values into template files
+- [mysql](https://github.com/NCAR/swes-container-tools/wiki/mysql) - Wrapper script for mysql client
+- [parmdb](https://github.com/NCAR/swes-container-tools/wiki/parmdb) - A simple secret/parameter database
+- [random](https://github.com/NCAR/swes-container-tools/wiki/random) - Generate random string of characters in base64 alphabet
