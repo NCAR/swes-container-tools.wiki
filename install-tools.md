@@ -7,7 +7,11 @@ SYNOPSIS
         install-tools -h|--help
 
 DESCRIPTION
-        This script just copies the scripts in the swes-container-tools repo
-        to a named directiry and ensures they are executable.
+        This script copies the scripts in the swes-container-tools repo
+        to a named directory and ensures they are executable.
+
+        It also installs the aws cli and the jq binary.
+
+        The script should be run as root.
 
 ```
