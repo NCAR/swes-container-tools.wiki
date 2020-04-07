@@ -7,11 +7,11 @@ SYNOPSIS
         parmdb -p|--put=param=value [-c|--constant] [-s|--secret]
         parmdb -g|--get=param [-d|--env-default]
         parmdb -i|--init=rcfile [-c|--constant] [-s|--secret]
-        parmdb -f|--load-file=filename
+        parmdb -a|--load-assignments=filename
         parmdb -e|--load-env [parms]
+        parmdb -f|--load-file=filename
         parmdb -l|--list[=names|secrets|values|allvalues]
         parmdb -r|--run command args...
-        parmdb -h|--help
 
 DESCRIPTION
         This script manages a simple file-system-based object store for
@@ -67,8 +67,8 @@ DESCRIPTION
             as secret; their values will not be shown by default (see
             -l|--list).
 
-        -f|--load-file=filename
-            Read parameter values from the named file and add them to the
+        -a|--load-assignments=filename
+            Read parameter assignments from the named file and add them to the
             database if and only if the parameters are already defined in the
             database. Blanks lines and lines starting with '#' are ignored.
             Lines ending with a backslash are concatenated with the following
@@ -84,6 +84,12 @@ DESCRIPTION
             have names matching already-defined parameters are added. This is
             meant to be used at application run-time to read configuration
             values/secrets from the environment.
+
+        -f|--load-file=filename
+            Use the basename of the given file as a parameter name and the
+            contents of the file as the parameter value. This is
+            meant to be used at application run-time to read configuration
+            values/secrets from a directory.
 
         -l|--list[=names|secrets|values|allvalues|puts]
             List all parameters in the database, one per line. If an argument
@@ -133,15 +139,15 @@ EXAMPLES
         command interpolation, etc.
 
         When running the container, an entrypoint script can load parameters
-        from both files and/or the environment. The --load-file option can
-        read shell-like rc files, but will not do any special parameter or
+        from both files and/or the environment. The --load-assignments option
+        can read shell-like rc files, but will not do any special parameter or
         command interpolation:
           
           #!/bin/sh
              .
              .
              .
-          parmdb --load-file=/run/secrets/runtime.rc
+          parmdb --load-assignments=/run/secrets/runtime.rc
           parmdb --load-env
 
         An entrypoint script can copy all parameters to an application's
