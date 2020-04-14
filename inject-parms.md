@@ -3,7 +3,7 @@ NAME
         inject-parms - Inject parameter values into template files
 
 SYNOPSIS
-        inject-parms [--force] input output
+        inject-parms [--force] [-v|--verbose] input output
         inject-parms -h|--help
 
 DESCRIPTION
