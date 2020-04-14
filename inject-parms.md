@@ -19,7 +19,7 @@ DESCRIPTION
         By default, inject-parms will not overwrite an existing file; if the --force
         option is given, it will.
 
-        inject-parms takes two arguments. The first argument in an input file or
+        inject-parms takes two arguments. The first argument is an input file or
         directory, and the second is an output file or directory. The second
         argument cannot be a file if an input directory is specified.
 
