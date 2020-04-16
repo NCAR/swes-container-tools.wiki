@@ -107,6 +107,8 @@ DESCRIPTION
             which allows the output to be evaluated to set shell variables.
             Hidden secrets are displayed without quotes as
                 <parmname>=-
+            Blank secrets are displayed without quotes as
+                <parmname>=
             Note that if the "-l" form is used, an argument is required.
             All arguments can be abbreviated to any leading substring (e.g.,
             "n", "na", "nam", and "name" are all valid alternatives to

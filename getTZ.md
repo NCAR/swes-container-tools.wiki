@@ -16,7 +16,7 @@ DESCRIPTION
         will be written to standard output.
 
         If the host does not have a /usr/share/zoneinfo directory (e.g. the "alpine"
-        distribution does not), the file ".zoneinfo" will be used instead;
+        distribution does not), the file "lib/zoneinfo" will be used instead;
         this file can be generated on a host with a /usr/share/zoneinfo directory using
         the --dump option.
 
