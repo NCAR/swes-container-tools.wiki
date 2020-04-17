@@ -7,19 +7,26 @@ SYNOPSIS
         load-certs -h|--help
 
 DESCRIPTION
-        Install TLS key and certificate files to an appropriate location.
-        The following arguments are supported:
+        Install TLS key and certificate files to an appropriate location if and
+        only if the TLS_CERT_NAME parameter is set (see the "parmdb" script).
 
-        indir
-            The input directory, which will be searched for any instances of
-            a <name>.key file and either a matching <name>.bundle.pem file or 
-            matching <name>.crt and <name>.CA.crt files. When a bundle.pem
-            file is found, site cert (.crt) and chain (CA.crt) will be
-            extracted. All found key/cert file sets will be installed.
+        The script takes two arguments: an input directory name and an output
+        directory name. The input directory will be searched for any .key,
+        .crt, .CA.crt, or .bundle.pem files having a basename that matches
+        $TLS_CERT_NAME. If a .bundle.pem file is found and there is no
+        corresponding .crt and .CA.crt file, the cert files will be extracted
+        from the .bundle.pem.
 
-        tlsdir
-            The installation directory; key files will be copied to
-            <tlsdir>/private/, and cert files will be copied to
-            <tlsdir>/certs/.
+        The output directory will be created if necessary, as well as "certs/"
+        and "private/" subdirectories.
+
+        If no .key file can be found but the TLS_PRIVATE_KEY parameter is set,
+        a .key file will be created with the value of $TLS_PRIVATE_KEY as its
+        contents.
+
+ENVIRONMENT
+        PARM_DB
+          The directory containing the parmdb "object database". This is
+          required.
 
 ```
