@@ -22,17 +22,19 @@ DESCRIPTION
         loaded using "parmdb --load-file=file". Refer to the parmdb script
         for more details.
 
-        When load-runtime-parms runs, it first checks the environment for defined parameters
-        using "parmdb --load-env". The environment MUST contain the PARM_DB
-        variable, and should contain the RUN_ENV variable (see ENVIRONMENT
-        below). Note that if the AWS's Parameter Store is used to inject
-        parameters, they will generally be defined via the environment; this
-        is the recommended way to inject secrets into a service running on AWS.
+        When load-runtime-parms runs, it first checks the environment for the PARM_DB and
+        RUN_ENV environment variables. PARM_DB MUST be set.
 
         If the RUN_ENV environment variable is set and a file called
         "./${RUN_ENV}.cnf" is found, the file is assumed to contain default
         parameters assignments; "parmdb --load-assignments" is used to load
         these defaults from the file.
+
+        load-runtime-parms then checks the environment for defined "parmdb" parameters
+        using "parmdb --load-env". Note that if the AWS's Parameter Store is
+        used to inject parameters, they will generally be defined via the
+        environment; this is the recommended way to inject secrets into a
+        service running on AWS.
 
         Next, if the environment variable (or parameter) AWS_S3_BUCKET is
         defined, parameters are assumed to be stored on Amazon S3 under the
