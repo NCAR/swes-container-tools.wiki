@@ -4,6 +4,7 @@ Many documents in the wiki are generated automatically when a change is
 committed. These documents are simply snapshots of each script's 
 documentation.
 
+- [buildinfo](https://github.com/NCAR/swes-container-tools/wiki/buildinfo) - Collect container build information
 - [check-mysql](https://github.com/NCAR/swes-container-tools/wiki/check-mysql) - Script to check if mysql server is running
 - [define-parms](https://github.com/NCAR/swes-container-tools/wiki/define-parms) - Process .rc files containing parameter definitions
 - [echo-n](https://github.com/NCAR/swes-container-tools/wiki/echo-n) - A portable "echo" command that suppresses the final newline
