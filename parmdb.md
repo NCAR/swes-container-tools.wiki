@@ -163,4 +163,7 @@ EXAMPLES
              .
           $ exec parmdb --run myapp
 
+SEE ALSO
+        define-parms, inject-parms, load-runtime-parms
+
 ```

@@ -29,7 +29,7 @@ EXAMPLES
           
           myfile=filea
           const dir=/tmp
-          param myfile=/
+          param myfile=$dir/$myfile
           secret mysecret=
 
         the parmdb "database" would contain a constant parameter called
