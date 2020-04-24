@@ -10,7 +10,7 @@ DESCRIPTION
         This script copies the scripts in the swes-container-tools repo
         to a named directory and ensures they are executable.
 
-        It also installs the aws cli and the jq binary.
+        It also installs the aws cli utility.
 
         The script should be run as root.
 
