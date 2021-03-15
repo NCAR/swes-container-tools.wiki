@@ -1,7 +1,7 @@
 Welcome to the swes-container-tools wiki!
 
 Many documents in the wiki are generated automatically when a change is
-committed. These documents are simply snapshots of each script's 
+committed. These documents are simply snapshots of each script's `--help`
 documentation.
 
 - [buildinfo](https://github.com/NCAR/swes-container-tools/wiki/buildinfo) - Collect container build information
